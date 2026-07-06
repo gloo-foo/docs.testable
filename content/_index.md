@@ -1,6 +1,7 @@
 ---
 title: testable
 ---
+
 **The shared test harness for `gloo-foo` pipeline commands.** It runs a `Command[[]byte, []byte]` against in-memory input and returns the captured output, so a command can be exercised without touching real files or I/O — behaving identically under test and in production.
 
 - **Source:** [gloo-foo/testable](https://github.com/gloo-foo/testable)
