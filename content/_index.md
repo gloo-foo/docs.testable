@@ -9,7 +9,7 @@ title: testable
 
 ## Install
 
-```
+```sh
 go get github.com/gloo-foo/testable
 ```
 
